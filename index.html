@@ -1,79 +1,64 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Khandakar Amir Hossain, embedded software and firmware engineer working in C/C++, embedded Linux, and industrial IoT.">
-  <meta name="theme-color" content="#f5f7fa">
-  <title>Khandakar Amir Hossain | Embedded Software &amp; Firmware Engineer</title>
-  <link rel="icon" href="./resources/images/icon.png">
-  <style>
-    :root { color-scheme: light; --paper:#f5f7fa; --card:#fff; --ink:#142638; --body:#34475a; --muted:#495f73; --line:#d6dfe8; --accent:#00665d; }
-    *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
-    main { max-width:64rem; margin:auto; padding:clamp(1.1rem,5vw,3.5rem); }
-    .hero { border-bottom:1px solid var(--line); padding:clamp(1.5rem,5vw,3rem) 0 2rem; }
-    .eyebrow { color:var(--accent); margin:0 0 .5rem; font-size:.85rem; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
-    h1,h2,h3,p { margin-top:0; }
-    h1 { font-size:clamp(2.15rem,6vw,3.75rem); letter-spacing:-.045em; line-height:1.08; margin-bottom:.7rem; }
-    h2 { font-size:1.5rem; line-height:1.2; letter-spacing:-.02em; }
-    h3 { font-size:1.15rem; line-height:1.3; margin-bottom:.55rem; }
-    p { color:var(--body); margin-bottom:.85rem; }
-    .specialties { font-weight:650; color:var(--ink); }
-    .intro { max-width:43rem; }
-    .links { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.35rem; }
-    .links a { color:var(--accent); padding:.42rem .8rem; border:1px solid var(--line); border-radius:.4rem; background:var(--card); font-weight:700; text-decoration:none; }
-    .links .primary { color:#fff; background:var(--accent); border-color:var(--accent); }
-    a { color:var(--accent); text-underline-offset:.2em; }
-    a:hover { text-decoration:underline; }
-    a:focus-visible { outline:3px solid #0878c1; outline-offset:4px; }
-    section { margin:2rem 0; }
-    .work { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
-    article { background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:1.15rem; }
-    article p:last-child { margin-bottom:0; }
-    .label { color:var(--muted); font-size:.88rem; font-weight:650; margin-bottom:.45rem; }
-    @media (max-width:38rem) { .work { grid-template-columns:1fr; } }
-  </style>
-</head>
-<body>
-  <main>
-    <header class="hero">
-      <p class="eyebrow">Embedded Software &amp; Firmware Engineer</p>
-      <h1>Khandakar Amir Hossain</h1>
-      <p class="specialties">C/C++ · Embedded Linux · Industrial IoT</p>
-      <p class="intro">I’m a Chief Researcher at Sanion in South Korea. I work on embedded Linux software for industrial devices, including an IEC&nbsp;61850-9-2 merging unit. At NybSys, I worked on firmware releases for IoT gateways and worked on deploying a land-mobile radio gateway.</p>
-      <nav class="links" aria-label="Résumé and contact">
-        <a class="primary" href="./RESUME.pdf">Résumé (PDF)</a>
-        <a href="https://github.com/amir-ice-1516-iu">GitHub</a>
-        <a href="https://www.linkedin.com/in/khondokaramirhossain/">LinkedIn</a>
-        <a href="mailto:amirkhondokar@gmail.com">Email</a>
-      </nav>
-    </header>
-    <section aria-labelledby="work-heading">
-      <h2 id="work-heading">Selected work</h2>
-      <div class="work">
-        <article>
-          <p class="label">Sanion · Industrial embedded Linux</p>
-          <h3>IM2 Intelligent Merging Unit</h3>
-          <p>Contributed embedded Linux software to releases 1.2 and 1.3 and worked on IEC&nbsp;61850-9-2 performance improvements.</p>
-        </article>
-        <article>
-          <p class="label">NybSys · Gateway firmware</p>
-          <h3>IG100 IoT Gateway</h3>
-          <p>Upgraded existing gateway firmware and added features. My work at NybSys also included firmware fixes and scripts for repetitive production tasks.</p>
-        </article>
-        <article>
-          <p class="label">NybSys · Product development</p>
-          <h3>NS_LMRG100 Radio Gateway</h3>
-          <p>Worked on design, development, testing, and deployment of the land-mobile radio gateway.</p>
-        </article>
-        <article>
-          <p class="label">Independent practice · Linux kernel</p>
-          <h3><a href="https://github.com/amir-ice-1516-iu/RV1106DeviceDriverPractice">LuckFox Pico Max / RV1106</a></h3>
-          <p>A small out-of-tree C kernel module that logs load and unload events, with a Makefile and an ARM cross-build script.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-</body>
+<html>
+	<head>
+		<title>Khandakar Amir Hossain</title>
+
+		<link rel="icon" type="image/png" href="./resources/images/icon.png">
+
+		<!--CSS-->
+		<link rel="stylesheet" type="text/css" href="./resources/bootstrap/css/bootstrap.css" />
+		<link rel="stylesheet" type="text/css" href="./resources/css/mycss.css" />
+
+	</head>
+
+
+	<body id="body">
+
+		<div class="row" id="block-0">
+			<div class="col-sm-2">
+			</div>
+			<img class="col-sm-3" id="profile-pic" src="./resources/images/profile_pic.jpg" alt="Profile Photo">
+			<div class="col-sm-4 px-4">
+				<h3 id="hello" class="lead">Hi, I am </h3>
+				<h2 id="heading-2">Khandakar Amir Hossain</h2>
+				<h2 id="research-interest">Chief Researcher at  <br> <a class="nostylelink" href="http://sanion.com/default/eng.php"> Sanion Co Ltd.</a></h2>
+				<b>Embedded Software &amp; Firmware Engineer · C/C++ · Embedded Linux · Industrial IoT</b>
+			</div>
+
+			<div class="col-sm-2 px-4">
+				<a href="https://amir-ice-1516-iu.github.io/RESUME.pdf" target="_blank"><button class="btn btn-info"><i class="ri-link-m"></i> CV</button></a>
+				<a href="mailto:amirkhondokar@gmail.com" target="_blank"><button class="btn btn-info"><i class="ri-mail-line"></i> Email</button></a>
+				<a href="https://github.com/amir-ice-1516-iu" target="_blank"><button class="btn btn-info"><i class="ri-github-fill"></i> Github</button></a>
+				<a href="https://www.linkedin.com/in/khondokaramirhossain/" target="_blank"><button class="btn btn-info"><i class="ri-linkedin-box-fill"></i> LinkedIn</button></a>
+			</div>
+		</div>
+
+		<div id="block">
+			<div class="row h-center" id="block-1">
+				Currently I'm working as a Chief Researcher at <br><a href="http://sanion.com/default/eng.php"> Sanion Co Ltd.</a>.
+				I develop embedded Linux software for industrial devices. <br>
+				At Sanion, I contributed to the IM2 Merging Unit releases  <br>
+				and worked on IEC 61850-9-2 performance improvements.           <br>
+				Previously at NybSys, I upgraded IG100 gateway firmware <br>
+				and helped develop, test, and deploy the NS_LMRG100 radio gateway.       <br>
+				My work includes firmware releases, protocol debugging, <br>
+				and automation for repetitive production tasks. <br>
+				I’m interested in low-level firmware and embedded systems for edge AI.<br>
+				<br><br>
+			</div>
+		</div>
+	</body>
+
+	<link rel="stylesheet" type="text/css" href="./resources/icons/remixicon.css" />
+
+	<!--JS-->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-180954231-1"></script>
+		<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'UA-180954231-1');	
+	</script>
+
 </html>
